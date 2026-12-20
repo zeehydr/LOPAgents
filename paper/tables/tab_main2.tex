@@ -1,0 +1,34 @@
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcrrrrrrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{ISIC 2019} & \multicolumn{3}{c}{ISIC 2018} & \multicolumn{3}{c}{MILK10k} & \multicolumn{3}{c}{Derm7pt} & \\
+\cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13} \cmidrule(lr){14-16}
+Method & Loss & Op. & GMACs & BACC & F1 & AUC & BACC & F1 & AUC & BACC & F1 & AUC & BACC & F1 & AUC & Rank \\
+\midrule
+\multicolumn{17}{l}{\textit{Image only}} \\
+\quad EfficientNet-B0 & CE &  & 0.40 & 56.03$^\dagger$ & 59.36$^\dagger$ & 92.44$^\dagger$ & 71.33$^\dagger$ & 73.68$^\dagger$ & 96.53$^\dagger$ & 44.81$^\dagger$ & 46.85 & 87.35 & 45.73$^\dagger$ & 46.91$^\dagger$ & 84.27$^\dagger$ & 9.6 \\
+\quad EfficientNet-B0 & LA &  & 0.40 & 62.57$^\dagger$ & 57.69$^\dagger$ & 92.32$^\dagger$ & 76.86 & 73.00$^\dagger$ & 96.36$^\dagger$ & 48.05$^\dagger$ & 42.81$^\dagger$ & 85.21$^\dagger$ & 48.74$^\dagger$ & 46.43$^\dagger$ & 83.49$^\dagger$ & 10.2 \\
+\quad EfficientNet-B0, MLP head & CE &  & 0.40 & 58.40$^\dagger$ & 61.25$^\dagger$ & 92.44$^\dagger$ & 71.76$^\dagger$ & 74.61$^\dagger$ & 96.49$^\dagger$ & 45.28$^\dagger$ & \textbf{47.12} & \textbf{89.51} & 58.35 & \textbf{59.92} & 89.52 & 5.8 \\
+\quad EfficientNet-B0, MLP head & LA &  & 0.40 & 63.56$^\dagger$ & 60.07$^\dagger$ & 92.32$^\dagger$ & 79.92 & 74.37$^\dagger$ & 96.66$^\dagger$ & 49.20 & 44.78$^\dagger$ & 86.16 & \textbf{63.87} & 55.32 & 88.71 & 5.8 \\
+\quad EfficientNet-B0, MLP head & LA & \checkmark & 0.40 & 63.83$^\dagger$ & 60.80$^\dagger$ & \underline{92.76}$^\dagger$ & 76.24 & 75.45$^\dagger$ & 96.77$^\dagger$ & 48.68$^\dagger$ & 44.78$^\dagger$ & 85.86 & 62.15 & 55.31 & 89.17 & 5.5 \\
+\quad EfficientNet-B4, MLP head, 380\,px & LA &  & 4.49 & \underline{65.10}$^\dagger$ & 60.35$^\dagger$ & 92.16$^\dagger$ & \underline{79.98} & 74.22$^\dagger$ & \underline{96.86}$^\dagger$ & \textbf{51.82} & 44.61 & 88.62 & 58.76 & 52.03 & 88.03 & 5.9 \\
+\midrule
+\multicolumn{17}{l}{\textit{Long-tailed learning}} \\
+\quad RIDE & -- &  & 0.68 & 60.57$^\dagger$ & \underline{61.88} & 89.84$^\dagger$ & 76.55 & \underline{76.18} & 95.99$^\dagger$ & 46.43$^\dagger$ & 46.87 & 88.00 & 58.80 & \underline{58.35} & 89.00 & 6.5 \\
+\quad BCL & -- &  & 0.40 & 61.19$^\dagger$ & 55.17$^\dagger$ & 91.56$^\dagger$ & \textbf{80.44} & 74.25$^\dagger$ & 96.60$^\dagger$ & 48.35 & 41.45$^\dagger$ & \underline{89.29} & 62.08 & 55.89 & \underline{89.54} & 6.7 \\
+\quad ECL & -- &  & 0.40 & 54.63$^\dagger$ & 56.32$^\dagger$ & 90.58$^\dagger$ & 69.80$^\dagger$ & 70.23$^\dagger$ & 95.31$^\dagger$ & 44.13$^\dagger$ & 44.45 & 86.32$^\dagger$ & 51.37$^\dagger$ & 50.40 & 86.93$^\dagger$ & 12.0 \\
+\midrule
+\multicolumn{17}{l}{\textit{Concept-based}} \\
+\quad Explicd & -- &  & 17.14 & 53.84$^\dagger$ & 54.14$^\dagger$ & 87.63$^\dagger$ & 72.46$^\dagger$ & 72.49$^\dagger$ & 94.64$^\dagger$ & 44.26$^\dagger$ & 45.12 & 83.81$^\dagger$ & 60.33 & 55.14 & 85.14$^\dagger$ & 11.8 \\
+\midrule
+\multicolumn{17}{l}{\textit{Image + metadata}} \\
+\quad MetaBlock & CE &  & 0.40 & 54.71$^\dagger$ & 57.44$^\dagger$ & 91.32$^\dagger$ & 59.05$^\dagger$ & 63.90$^\dagger$ & 91.45$^\dagger$ & 36.54$^\dagger$ & 38.80$^\dagger$ & 87.07 & 43.69$^\dagger$ & 43.75$^\dagger$ & 82.73$^\dagger$ & 13.7 \\
+\quad MetaBlock & LA &  & 0.40 & 60.10$^\dagger$ & 57.75$^\dagger$ & 90.91$^\dagger$ & 62.55$^\dagger$ & 63.89$^\dagger$ & 92.82$^\dagger$ & 43.95$^\dagger$ & 39.35$^\dagger$ & 85.72 & 48.44$^\dagger$ & 38.56$^\dagger$ & 78.94$^\dagger$ & 13.2 \\
+\quad MetaBlock, official recipe & -- &  & 0.40 & 55.71$^\dagger$ & 53.77$^\dagger$ & 90.14$^\dagger$ & 59.33$^\dagger$ & 60.84$^\dagger$ & 87.66$^\dagger$ & 21.16$^\dagger$ & 12.73$^\dagger$ & 68.48$^\dagger$ & 40.34$^\dagger$ & 28.54$^\dagger$ & 70.60$^\dagger$ & 15.5 \\
+\quad Concatenation & LA &  & 0.40 & 63.25$^\dagger$ & 61.08$^\dagger$ & 92.02$^\dagger$ & 78.04 & 72.93$^\dagger$ & 96.53$^\dagger$ & 49.89 & 44.44$^\dagger$ & 87.56 & 63.33 & 55.29 & 88.84 & 6.5 \\
+\quad Concatenation & LA & \checkmark & 0.40 & 62.81$^\dagger$ & 61.03$^\dagger$ & 92.46$^\dagger$ & 75.80 & 74.75$^\dagger$ & 96.78$^\dagger$ & 49.13 & 45.27 & 87.45 & 63.41 & 54.95 & 89.00 & \underline{5.4} \\
+\midrule
+\multicolumn{17}{l}{\textit{Multi-agent}} \\
+\quad \textbf{LOPAgents (ours)} & -- & \checkmark & 0.48 & \textbf{66.79} & \textbf{62.88} & \textbf{93.90} & 77.45 & \textbf{77.82} & \textbf{97.50} & \underline{51.49} & \underline{47.01} & 89.19 & \underline{63.70} & 57.16 & \textbf{90.22} & \textbf{1.9} \\
+\bottomrule
+\end{tabular}}

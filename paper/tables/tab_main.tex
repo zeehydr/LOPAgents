@@ -1,0 +1,34 @@
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{2}{c}{ISIC 2019} & \multicolumn{2}{c}{ISIC 2018} & \multicolumn{2}{c}{MILK10k} & \multicolumn{2}{c}{Derm7pt} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Method & BACC & F1 & BACC & F1 & BACC & F1 & BACC & F1 \\
+\midrule
+\multicolumn{9}{l}{\textit{Image only}} \\
+\quad EfficientNet-B0, CE & 56.03$^\dagger$ & 59.36$^\dagger$ & 71.33$^\dagger$ & 73.68$^\dagger$ & 44.81$^\dagger$ & 46.85 & 45.73$^\dagger$ & 46.91$^\dagger$ \\
+\quad EfficientNet-B0, LA & 62.57$^\dagger$ & 57.69$^\dagger$ & 76.86 & 73.00$^\dagger$ & 48.05$^\dagger$ & 42.81$^\dagger$ & 48.74$^\dagger$ & 46.43$^\dagger$ \\
+\quad B0 + MLP head, CE & 58.40$^\dagger$ & 61.25$^\dagger$ & 71.76$^\dagger$ & 74.61$^\dagger$ & 45.28$^\dagger$ & \textbf{47.12} & 58.35 & \textbf{59.92} \\
+\quad B0 + MLP head, LA & 63.56$^\dagger$ & 60.07$^\dagger$ & 79.92 & 74.37$^\dagger$ & 49.20 & 44.78$^\dagger$ & \textbf{63.87} & 55.32 \\
+\quad B0 + MLP head, LA + op. & 63.83$^\dagger$ & 60.80$^\dagger$ & 76.24 & 75.45$^\dagger$ & 48.68$^\dagger$ & 44.78$^\dagger$ & 62.15 & 55.31 \\
+\quad B4 + MLP head, LA, 380\,px & 65.10$^\dagger$ & 60.35$^\dagger$ & 79.98 & 74.22$^\dagger$ & \textbf{51.82} & 44.61 & 58.76 & 52.03 \\
+\midrule
+\multicolumn{9}{l}{\textit{Long-tailed learning}} \\
+\quad RIDE & 60.57$^\dagger$ & 61.88 & 76.55 & 76.18 & 46.43$^\dagger$ & 46.87 & 58.80 & 58.35 \\
+\quad BCL & 61.19$^\dagger$ & 55.17$^\dagger$ & \textbf{80.44} & 74.25$^\dagger$ & 48.35 & 41.45$^\dagger$ & 62.08 & 55.89 \\
+\quad ECL & 54.63$^\dagger$ & 56.32$^\dagger$ & 69.80$^\dagger$ & 70.23$^\dagger$ & 44.13$^\dagger$ & 44.45 & 51.37$^\dagger$ & 50.40 \\
+\midrule
+\multicolumn{9}{l}{\textit{Concept-based}} \\
+\quad Explicd & 53.84$^\dagger$ & 54.14$^\dagger$ & 72.46$^\dagger$ & 72.49$^\dagger$ & 44.26$^\dagger$ & 45.12 & 60.33 & 55.14 \\
+\midrule
+\multicolumn{9}{l}{\textit{Image + metadata}} \\
+\quad MetaBlock, CE & 54.71$^\dagger$ & 57.44$^\dagger$ & 59.05$^\dagger$ & 63.90$^\dagger$ & 36.54$^\dagger$ & 38.80$^\dagger$ & 43.69$^\dagger$ & 43.75$^\dagger$ \\
+\quad MetaBlock, LA & 60.10$^\dagger$ & 57.75$^\dagger$ & 62.55$^\dagger$ & 63.89$^\dagger$ & 43.95$^\dagger$ & 39.35$^\dagger$ & 48.44$^\dagger$ & 38.56$^\dagger$ \\
+\quad MetaBlock, official recipe & 55.71$^\dagger$ & 53.77$^\dagger$ & 59.33$^\dagger$ & 60.84$^\dagger$ & 21.16$^\dagger$ & 12.73$^\dagger$ & 40.34$^\dagger$ & 28.54$^\dagger$ \\
+\quad Concatenation, LA & 63.25$^\dagger$ & 61.08$^\dagger$ & 78.04 & 72.93$^\dagger$ & 49.89 & 44.44$^\dagger$ & 63.33 & 55.29 \\
+\quad Concatenation, LA + op. & 62.81$^\dagger$ & 61.03$^\dagger$ & 75.80 & 74.75$^\dagger$ & 49.13 & 45.27 & 63.41 & 54.95 \\
+\midrule
+\multicolumn{9}{l}{\textit{Multi-agent}} \\
+\quad \textbf{LOPAgents} & \textbf{66.79} & \textbf{62.88} & 77.45 & \textbf{77.82} & 51.49 & 47.01 & 63.70 & 57.16 \\
+\bottomrule
+\end{tabular}}

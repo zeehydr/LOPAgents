@@ -1,0 +1,136 @@
+
+===== derm7pt
+                method  n_runs balanced_accuracy     macro_f1    macro_auc     accuracy  params_M
+                   bcl       3      62.08 ± 1.04 55.89 ± 1.13 89.54 ± 0.47 67.51 ± 0.96       NaN
+    concat-zerometa_ce       3      58.35 ± 1.81 59.92 ± 0.81 89.52 ± 0.82 73.50 ± 1.14      4.34
+    concat-zerometa_la       3      63.87 ± 1.56 55.32 ± 1.34 88.71 ± 1.23 66.84 ± 1.52      4.34
+             concat_la       3      63.33 ± 0.77 55.29 ± 1.38 88.84 ± 1.18 67.09 ± 1.75      4.34
+                   ecl       3      51.37 ± 3.83 50.40 ± 5.09 86.93 ± 0.78 66.50 ± 2.27       NaN
+    efficientnet_b0_ce       3      45.73 ± 3.90 46.91 ± 4.23 84.27 ± 2.04 66.41 ± 2.93      4.01
+    efficientnet_b0_la       3      48.74 ± 2.15 46.43 ± 2.73 83.49 ± 2.80 62.45 ± 3.17      4.01
+               explicd       3      60.33 ± 0.41 55.14 ± 1.08 85.14 ± 1.32 70.89 ± 0.00       NaN
+metablock-official_wce       3      40.34 ± 1.93 28.54 ± 3.46 70.60 ± 1.02 35.78 ± 3.19      4.02
+          metablock_ce       3      43.69 ± 3.31 43.75 ± 4.49 82.73 ± 0.80 68.27 ± 2.66      4.34
+          metablock_la       3      48.44 ± 2.28 38.56 ± 3.62 78.94 ± 1.26 51.05 ± 5.26      4.34
+                  ride       3      58.80 ± 2.09 58.35 ± 2.57 89.00 ± 0.44 71.22 ± 1.27       NaN
+  bcl recall: BCC 58.3, MEL 58.1, MISC 61.7, NEV 74.4, SK 57.9
+  concat-zerometa_ce recall: BCC 56.2, MEL 65.0, MISC 50.8, NEV 86.3, SK 33.3
+  concat-zerometa_la recall: BCC 75.0, MEL 53.8, MISC 60.0, NEV 74.4, SK 56.1
+  concat_la recall: BCC 70.8, MEL 55.1, MISC 60.0, NEV 74.6, SK 56.1
+  ecl recall: BCC 54.2, MEL 46.9, MISC 51.7, NEV 83.1, SK 21.1
+  efficientnet_b0_ce recall: BCC 35.4, MEL 57.4, MISC 37.5, NEV 82.5, SK 15.8
+  efficientnet_b0_la recall: BCC 50.0, MEL 57.1, MISC 42.5, NEV 73.1, SK 21.1
+  explicd recall: BCC 81.2, MEL 56.8, MISC 45.8, NEV 84.5, SK 33.3
+  metablock-official_wce recall: BCC 43.8, MEL 15.2, MISC 53.3, NEV 40.3, SK 49.1
+  metablock_ce recall: BCC 47.9, MEL 47.2, MISC 23.3, NEV 93.0, SK 7.0
+  metablock_la recall: BCC 58.3, MEL 27.1, MISC 40.8, NEV 63.3, SK 52.6
+  ride recall: BCC 50.0, MEL 60.1, MISC 59.2, NEV 82.6, SK 42.1
+
+===== isic2018
+                method  n_runs balanced_accuracy     macro_f1    macro_auc     accuracy  params_M
+                   bcl       3      80.44 ± 1.86 74.25 ± 2.49 96.60 ± 0.22 82.16 ± 1.36       NaN
+    concat-zerometa_ce       3      71.76 ± 1.62 74.61 ± 1.21 96.49 ± 0.57 84.61 ± 0.47      4.34
+    concat-zerometa_la       3      79.92 ± 1.03 74.37 ± 1.85 96.66 ± 0.07 82.54 ± 1.22      4.34
+             concat_la       3      78.04 ± 1.40 72.93 ± 2.40 96.53 ± 0.11 82.36 ± 1.68      4.34
+                   ecl       3      69.80 ± 0.50 70.23 ± 0.52 95.31 ± 0.15 81.28 ± 0.54       NaN
+    efficientnet_b0_ce       3      71.33 ± 0.95 73.68 ± 1.14 96.53 ± 0.04 83.84 ± 0.14      4.02
+    efficientnet_b0_la       3      76.86 ± 0.76 73.00 ± 1.67 96.36 ± 0.10 82.01 ± 0.81      4.02
+               explicd       3      72.46 ± 0.66 72.49 ± 2.36 94.64 ± 1.23 82.08 ± 1.09       NaN
+metablock-official_wce       3      59.33 ± 2.30 60.84 ± 2.98 87.66 ± 2.93 78.59 ± 2.17      4.02
+ metablock-zerometa_ce       1      18.10 ± 0.00 10.05 ± 0.00 55.02 ± 0.00 22.49 ± 0.00      4.34
+          metablock_ce       3      59.05 ± 2.13 63.90 ± 1.67 91.45 ± 3.13 81.22 ± 1.09      4.34
+          metablock_la       3      62.55 ± 2.27 63.89 ± 2.25 92.82 ± 1.09 80.73 ± 1.08      4.34
+                  ride       3      76.55 ± 0.86 76.18 ± 0.45 95.99 ± 0.05 83.36 ± 1.29       NaN
+  bcl recall: BCC 82.1, MEL 59.6, AKIEC 85.3, BKL 73.3, DF 79.5, NV 88.0, VASC 95.2
+  concat-zerometa_ce recall: BCC 79.6, MEL 61.6, AKIEC 75.2, BKL 68.8, DF 61.4, NV 95.7, VASC 60.0
+  concat-zerometa_la recall: BCC 81.7, MEL 70.8, AKIEC 86.0, BKL 71.3, DF 73.5, NV 87.6, VASC 88.6
+  concat_la recall: BCC 81.4, MEL 69.8, AKIEC 83.7, BKL 71.9, DF 69.7, NV 87.9, VASC 81.9
+  ecl recall: BCC 73.8, MEL 50.7, AKIEC 76.7, BKL 62.4, DF 64.4, NV 93.9, VASC 66.7
+  efficientnet_b0_ce recall: BCC 81.7, MEL 58.9, AKIEC 81.4, BKL 67.3, DF 56.8, NV 95.1, VASC 58.1
+  efficientnet_b0_la recall: BCC 79.2, MEL 68.0, AKIEC 82.2, BKL 69.9, DF 71.2, NV 88.4, VASC 79.0
+  explicd recall: BCC 72.8, MEL 65.9, AKIEC 64.3, BKL 69.3, DF 72.7, NV 90.8, VASC 71.4
+  metablock-official_wce recall: BCC 58.8, MEL 62.6, AKIEC 73.6, BKL 78.2, DF 21.2, NV 88.5, VASC 32.4
+  metablock-zerometa_ce recall: BCC 71.0, MEL 0.0, AKIEC 0.0, BKL 33.6, DF 0.0, NV 22.1, VASC 0.0
+  metablock_ce recall: BCC 61.3, MEL 55.8, AKIEC 72.1, BKL 71.1, DF 20.5, NV 95.5, VASC 37.1
+  metablock_la recall: BCC 68.8, MEL 59.5, AKIEC 75.2, BKL 75.3, DF 26.5, NV 91.7, VASC 41.0
+  ride recall: BCC 83.9, MEL 64.9, AKIEC 69.8, BKL 70.5, DF 72.0, NV 91.0, VASC 83.8
+
+===== isic2019
+                method  n_runs balanced_accuracy     macro_f1    macro_auc     accuracy  params_M
+                   bcl       3      61.19 ± 0.62 55.17 ± 0.60 91.56 ± 0.31 67.18 ± 0.76       NaN
+    concat-zerometa_ce       3      58.40 ± 0.74 61.25 ± 0.60 92.44 ± 0.54 72.92 ± 0.67      4.34
+    concat-zerometa_la       3      63.56 ± 1.43 60.07 ± 0.98 92.32 ± 0.09 70.14 ± 0.47      4.34
+             concat_la       3      63.25 ± 2.33 61.08 ± 1.08 92.02 ± 0.48 71.25 ± 0.01      4.34
+                   ecl       3      54.63 ± 1.04 56.32 ± 1.05 90.58 ± 0.37 69.05 ± 0.17       NaN
+    efficientnet_b0_ce       3      56.03 ± 0.82 59.36 ± 1.10 92.44 ± 0.22 71.71 ± 0.98      4.02
+    efficientnet_b0_la       3      62.57 ± 1.56 57.69 ± 1.07 92.32 ± 0.24 68.37 ± 1.31      4.02
+               explicd       3      53.84 ± 1.17 54.14 ± 1.82 87.63 ± 0.65 67.39 ± 1.03       NaN
+metablock-official_wce       3      55.71 ± 0.81 53.77 ± 1.03 90.14 ± 0.79 66.27 ± 1.67      4.02
+ metablock-zerometa_ce       1      13.55 ± 0.00  9.16 ± 0.00 50.48 ± 0.00 22.27 ± 0.00      4.34
+          metablock_ce       3      54.71 ± 1.17 57.44 ± 1.48 91.32 ± 0.32 72.05 ± 0.48      4.34
+          metablock_la       3      60.10 ± 0.91 57.75 ± 0.62 90.91 ± 0.28 70.82 ± 0.55      4.34
+                  ride       3      60.57 ± 0.47 61.88 ± 0.79 89.84 ± 0.47 72.47 ± 0.75       NaN
+  bcl recall: BCC 73.4, MEL 63.5, BKL 45.7, DF 66.7, NV 75.4, VASC 57.7, AK 57.8, SCC 49.3
+  concat-zerometa_ce recall: BCC 80.9, MEL 68.9, BKL 47.8, DF 42.9, NV 86.0, VASC 47.8, AK 51.1, SCC 41.8
+  concat-zerometa_la recall: BCC 76.0, MEL 67.4, BKL 49.8, DF 65.2, NV 77.6, VASC 59.0, AK 64.3, SCC 49.3
+  concat_la recall: BCC 77.4, MEL 67.9, BKL 48.7, DF 61.9, NV 80.5, VASC 61.9, AK 60.6, SCC 47.1
+  ecl recall: BCC 79.5, MEL 63.7, BKL 40.4, DF 50.9, NV 84.2, VASC 48.4, AK 35.7, SCC 34.1
+  efficientnet_b0_ce recall: BCC 79.8, MEL 68.2, BKL 47.9, DF 38.8, NV 85.3, VASC 44.6, AK 43.8, SCC 39.8
+  efficientnet_b0_la recall: BCC 74.3, MEL 66.4, BKL 47.8, DF 65.2, NV 75.3, VASC 57.7, AK 60.9, SCC 53.1
+  explicd recall: BCC 82.3, MEL 65.6, BKL 45.2, DF 54.9, NV 78.5, VASC 48.1, AK 24.0, SCC 32.1
+  metablock-official_wce recall: BCC 69.7, MEL 68.6, BKL 38.0, DF 34.4, NV 74.4, VASC 44.9, AK 65.5, SCC 50.1
+  metablock-zerometa_ce recall: BCC 66.9, MEL 0.0, BKL 16.8, DF 0.0, NV 24.7, VASC 0.0, AK 0.0, SCC 0.0
+  metablock_ce recall: BCC 77.5, MEL 67.2, BKL 47.1, DF 29.3, NV 86.9, VASC 34.6, AK 55.1, SCC 40.0
+  metablock_la recall: BCC 73.3, MEL 67.2, BKL 47.6, DF 48.7, NV 82.4, VASC 51.3, AK 61.6, SCC 48.7
+  ride recall: BCC 81.2, MEL 69.9, BKL 48.3, DF 50.9, NV 83.5, VASC 57.7, AK 50.0, SCC 43.0
+
+===== milk10k
+                   method  n_runs balanced_accuracy     macro_f1    macro_auc     accuracy  params_M
+                   bcl_cv       5      48.35 ± 4.14 41.45 ± 2.06 89.29 ± 1.96 64.52 ± 1.72       NaN
+    concat-zerometa_ce_cv       5      45.28 ± 3.22 47.12 ± 2.85 89.51 ± 2.69 74.08 ± 0.67      4.34
+    concat-zerometa_la_cv       5      49.20 ± 3.85 44.78 ± 2.92 86.16 ± 3.19 69.10 ± 0.48      4.34
+             concat_la_cv       5      49.89 ± 3.36 44.44 ± 2.42 87.56 ± 2.76 68.70 ± 0.85      4.34
+                   ecl_cv       5      44.13 ± 6.17 44.45 ± 5.12 86.32 ± 2.90 70.32 ± 0.85       NaN
+    efficientnet_b0_ce_cv       5      44.81 ± 4.29 46.85 ± 5.41 87.35 ± 2.32 72.10 ± 1.11      4.02
+    efficientnet_b0_la_cv       5      48.05 ± 3.66 42.81 ± 2.43 85.21 ± 2.09 66.26 ± 0.83      4.02
+               explicd_cv       5      44.26 ± 3.75 45.12 ± 3.97 83.81 ± 4.15 71.89 ± 1.43       NaN
+metablock-official_wce_cv       5      21.16 ± 2.31 12.73 ± 2.45 68.48 ± 3.57 20.59 ± 6.67      4.02
+          metablock_ce_cv       5      36.54 ± 3.07 38.80 ± 3.87 87.07 ± 1.87 72.27 ± 1.39      4.34
+          metablock_la_cv       5      43.95 ± 5.24 39.35 ± 3.41 85.72 ± 2.65 67.39 ± 2.15      4.34
+                  ride_cv       5      46.43 ± 3.84 46.87 ± 3.59 88.00 ± 1.66 72.44 ± 1.60       NaN
+  bcl_cv recall: BCC 74.9, MEL 54.7, AKIEC 53.8, BKL 36.2, DF 51.8, NV 65.0, VASC 78.7, BEN_OTH 16.4, INF 34.0, MAL_OTH 0.0, SCCKA 66.4
+  bcl_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 48.32 | F1 41.44 | recall AKIEC 53.8, BCC 74.9, BEN_OTH 15.9, BKL 36.2, DF 51.9, INF 34.0, MAL_OTH 0.0, MEL 54.7, NV 65.0, SCCKA 66.4, VASC 78.7
+  concat-zerometa_ce_cv recall: BCC 92.8, MEL 52.2, AKIEC 42.3, BKL 43.2, DF 34.7, NV 78.2, VASC 72.2, BEN_OTH 7.2, INF 12.0, MAL_OTH 0.0, SCCKA 63.2
+  concat-zerometa_ce_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 45.24 | F1 47.31 | recall AKIEC 42.2, BCC 92.8, BEN_OTH 6.8, BKL 43.2, DF 34.6, INF 12.0, MAL_OTH 0.0, MEL 52.2, NV 78.2, SCCKA 63.2, VASC 72.3
+  concat-zerometa_la_cv recall: BCC 81.9, MEL 56.0, AKIEC 50.2, BKL 42.7, DF 51.8, NV 70.7, VASC 83.1, BEN_OTH 13.9, INF 26.0, MAL_OTH 0.0, SCCKA 64.9
+  concat-zerometa_la_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 49.17 | F1 44.68 | recall AKIEC 50.2, BCC 81.9, BEN_OTH 13.6, BKL 42.6, DF 51.9, INF 26.0, MAL_OTH 0.0, MEL 56.0, NV 70.6, SCCKA 64.9, VASC 83.0
+  concat_la_cv recall: BCC 80.3, MEL 55.1, AKIEC 54.2, BKL 43.0, DF 54.0, NV 71.2, VASC 80.9, BEN_OTH 20.6, INF 24.0, MAL_OTH 0.0, SCCKA 65.5
+  concat_la_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 49.86 | F1 44.26 | recall AKIEC 54.1, BCC 80.3, BEN_OTH 20.5, BKL 43.0, DF 53.8, INF 24.0, MAL_OTH 0.0, MEL 55.1, NV 71.2, SCCKA 65.5, VASC 80.9
+  ecl_cv recall: BCC 88.9, MEL 51.8, AKIEC 43.2, BKL 37.9, DF 36.2, NV 69.8, VASC 61.8, BEN_OTH 19.2, INF 16.0, MAL_OTH 0.0, SCCKA 60.7
+  ecl_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 44.07 | F1 45.22 | recall AKIEC 43.2, BCC 88.9, BEN_OTH 18.2, BKL 37.9, DF 36.5, INF 16.0, MAL_OTH 0.0, MEL 51.8, NV 69.8, SCCKA 60.7, VASC 61.7
+  efficientnet_b0_ce_cv recall: BCC 91.3, MEL 52.2, AKIEC 44.6, BKL 38.1, DF 32.9, NV 73.7, VASC 68.7, BEN_OTH 19.2, INF 12.0, MAL_OTH 0.0, SCCKA 60.3
+  efficientnet_b0_ce_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 44.64 | F1 47.02 | recall AKIEC 44.6, BCC 91.3, BEN_OTH 18.2, BKL 38.1, DF 32.7, INF 12.0, MAL_OTH 0.0, MEL 52.2, NV 73.7, SCCKA 60.3, VASC 68.1
+  efficientnet_b0_la_cv recall: BCC 79.5, MEL 52.0, AKIEC 50.2, BKL 35.7, DF 51.6, NV 68.2, VASC 80.9, BEN_OTH 25.3, INF 24.0, MAL_OTH 0.0, SCCKA 61.1
+  efficientnet_b0_la_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 48.04 | F1 42.88 | recall AKIEC 50.2, BCC 79.5, BEN_OTH 25.0, BKL 35.7, DF 51.9, INF 24.0, MAL_OTH 0.0, MEL 52.0, NV 68.2, SCCKA 61.1, VASC 80.9
+  explicd_cv recall: BCC 91.4, MEL 56.9, AKIEC 40.6, BKL 34.9, DF 34.7, NV 74.4, VASC 74.9, BEN_OTH 6.9, INF 14.0, MAL_OTH 0.0, SCCKA 58.1
+  explicd_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 44.20 | F1 45.45 | recall AKIEC 40.6, BCC 91.4, BEN_OTH 6.8, BKL 34.9, DF 34.6, INF 14.0, MAL_OTH 0.0, MEL 56.9, NV 74.4, SCCKA 58.1, VASC 74.5
+  metablock-official_wce_cv recall: BCC 12.3, MEL 9.3, AKIEC 22.5, BKL 2.4, DF 44.4, NV 49.5, VASC 2.0, BEN_OTH 18.1, INF 12.0, MAL_OTH 10.0, SCCKA 50.3
+  metablock-official_wce_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 21.26 | F1 13.29 | recall AKIEC 22.4, BCC 12.3, BEN_OTH 18.2, BKL 2.4, DF 44.2, INF 12.0, MAL_OTH 11.1, MEL 9.3, NV 49.5, SCCKA 50.3, VASC 2.1
+  metablock_ce_cv recall: BCC 93.9, MEL 50.0, AKIEC 37.6, BKL 40.3, DF 21.3, NV 75.9, VASC 21.1, BEN_OTH 2.2, INF 2.0, MAL_OTH 0.0, SCCKA 57.7
+  metablock_ce_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 36.55 | F1 39.12 | recall AKIEC 37.6, BCC 93.9, BEN_OTH 2.3, BKL 40.3, DF 21.2, INF 2.0, MAL_OTH 0.0, MEL 50.0, NV 75.9, SCCKA 57.7, VASC 21.3
+  metablock_la_cv recall: BCC 84.5, MEL 50.9, AKIEC 43.2, BKL 30.5, DF 54.2, NV 69.4, VASC 40.4, BEN_OTH 13.3, INF 26.0, MAL_OTH 10.0, SCCKA 60.9
+  metablock_la_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 44.05 | F1 38.88 | recall AKIEC 43.2, BCC 84.5, BEN_OTH 13.6, BKL 30.5, DF 53.8, INF 26.0, MAL_OTH 11.1, MEL 50.9, NV 69.4, SCCKA 60.9, VASC 40.4
+  ride_cv recall: BCC 89.9, MEL 59.3, AKIEC 51.5, BKL 37.9, DF 36.4, NV 73.6, VASC 74.2, BEN_OTH 15.8, INF 12.0, MAL_OTH 0.0, SCCKA 60.1
+  ride_cv pooled out-of-fold:
+    seed 0 (5 folds, n=5240): BACC 46.47 | F1 47.20 | recall AKIEC 51.5, BCC 89.9, BEN_OTH 15.9, BKL 37.9, DF 36.5, INF 12.0, MAL_OTH 0.0, MEL 59.3, NV 73.6, SCCKA 60.0, VASC 74.5

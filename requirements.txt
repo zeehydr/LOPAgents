@@ -1,0 +1,17 @@
+# Core: agents, coordinator, evaluation
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+numpy>=1.23
+pandas>=1.5
+Pillow>=9.0
+
+# EGE-UNet lesion segmenter
+einops>=0.6
+
+# Figures (paper/) and the risk-coverage plot of tiered.py
+matplotlib>=3.7
+
+# Optional: MACs in the efficiency benchmark, and the Explicd baseline
+fvcore>=0.1.5
+open_clip_torch>=2.20

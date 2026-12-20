@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "LOPAgents"
+type: software
+authors:
+  - family-names: Haider
+    given-names: Zeeshan
+    affiliation: "School of Computing and Artificial Intelligence, Southwest Jiaotong University"
+  - family-names: Huang
+    given-names: Haiyu
+    affiliation: "School of Computing and Artificial Intelligence, Southwest Jiaotong University"
+repository-code: "https://github.com/zeehydr/LOPAgents"
+license: MIT
+preferred-citation:
+  type: article
+  title: "LOPAgents: A lightweight multi-agent opinion-pooling method for imbalanced skin lesion diagnosis with incomplete metadata"
+  authors:
+    - family-names: Haider
+      given-names: Zeeshan
+    - family-names: Huang
+      given-names: Haiyu
+  journal: "Expert Systems with Applications"
+  year: 2026
+  notes: "Under review"
